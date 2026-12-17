@@ -1,0 +1,6 @@
+sentence-transformers   # runs the embedding model on your laptop
+chromadb                # stores vectors and searches them
+openai                  # talks to any OpenAI-compatible LLM API
+python-dotenv           # reads your secret API key from the .env file
+datasets                # downloads datasets from Hugging Face
+streamlit               # the chat web page (module 9)

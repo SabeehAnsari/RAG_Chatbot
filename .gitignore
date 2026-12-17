@@ -1,0 +1,15 @@
+# Secrets must never be uploaded
+.env
+
+# These can be recreated, so there is no need to save them in git
+.venv/
+__pycache__/
+data/
+models/
+screenshots/
+
+# Settings for AI coding tools, not part of the chatbot
+.agent/
+.agents/
+.gemini/
+.impeccable/
