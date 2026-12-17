@@ -36,6 +36,12 @@ CHUNK_OVERLAP = 20
 EMBEDDING_MODEL = "all-MiniLM-L6-v2"
 # A local copy means we don't need to download the model again.
 EMBEDDING_MODEL_PATH = PROJECT_DIR / "models" / EMBEDDING_MODEL
+# Use the local copy if there is one. Otherwise download it from Hugging Face.
+EMBEDDING_MODEL_SOURCE = (
+    str(EMBEDDING_MODEL_PATH)
+    if EMBEDDING_MODEL_PATH.exists()
+    else f"sentence-transformers/{EMBEDDING_MODEL}"
+)
 
 # --- Vector store ---
 COLLECTION_NAME = "medquad"

@@ -10,7 +10,7 @@ import config
 # Loading the model is slow, so keep it in memory and reuse it.
 @lru_cache(maxsize=1)
 def get_model():
-    return SentenceTransformer(str(config.EMBEDDING_MODEL_PATH))
+    return SentenceTransformer(config.EMBEDDING_MODEL_SOURCE)
 
 
 def embed(texts):

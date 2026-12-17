@@ -52,7 +52,7 @@ def count_tokens(chunks):
     # Imported here because only this check needs it.
     from transformers import AutoTokenizer
 
-    tokenizer = AutoTokenizer.from_pretrained(str(config.EMBEDDING_MODEL_PATH))
+    tokenizer = AutoTokenizer.from_pretrained(config.EMBEDDING_MODEL_SOURCE)
     return [
         len(tokenizer.encode(chunk["text"], truncation=False, verbose=False))
         for chunk in chunks

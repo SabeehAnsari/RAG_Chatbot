@@ -5,3 +5,8 @@ backgroundColor = "#F2F5F1"
 secondaryBackgroundColor = "#E7EDE5"
 textColor = "#1C2520"
 font = "sans serif"
+
+[server]
+# Only accept connections from this laptop. Every question costs API money,
+# so other people on the network must not be able to use the app.
+address = "localhost"
